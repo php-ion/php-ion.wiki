@@ -4,7 +4,7 @@ Install gdb and install dev package of PHP
 
 ### Ubuntu
 
-```shell
+```sh
 # install GDB
 sudo apt-get install gdb
 # install PHP7 with debug
@@ -17,7 +17,7 @@ sudo apt-get install php-dev
 
 ### MacPorts
 
-```shell
+```sh
 # install GDB
 sudo port install gdb
 # install PHP7 with debug
