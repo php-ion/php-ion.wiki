@@ -1,5 +1,4 @@
-How to install gdb
-===
+Install gdb and install dev package of PHP
 
 ## Linux
 
